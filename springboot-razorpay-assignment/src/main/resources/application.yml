@@ -11,3 +11,6 @@ spring:
 logging:
   level:
     root: INFO
+    org.springframework.web: INFO
+  pattern:
+    console: "%d{HH:mm:ss.SSS} %-5level [%thread] %logger{36} - %msg%n"
